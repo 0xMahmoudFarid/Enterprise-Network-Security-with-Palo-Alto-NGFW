@@ -67,6 +67,5 @@ Adds SSL Forward Proxy decryption for traffic from Trust to the DMZ web server, 
 
 ## Notes and limitations
 - At first, curl to the HTTPS port returned a "wrong version number" error. Enabling the default-ssl Apache site and reloading Apache fixed it.
-- [Add the problem you fixed during the zone protection test.]
 - The firewall's CA certificates are not installed on the client, so curl -k was used and decryption was verified through logs and the certificate issuer.
 - The lab has no Palo Alto subscriptions. SSL decryption and Zone Protection do not need one. Threat Prevention, URL Filtering, and WildFire are not part of this lab.
