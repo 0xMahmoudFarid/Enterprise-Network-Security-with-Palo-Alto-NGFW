@@ -96,7 +96,6 @@ Forwards firewall traffic logs to a syslog server in the DMZ, and builds a site-
 - The tunnel stayed in "connecting" at first. The Destination NAT rule from Phase 2 translated any traffic arriving at the firewall's Untrust address, including IKE (UDP 500), to the DMZ server, so the firewall never saw the IKE packets. I added a no-NAT rule for the VPN peer above the Destination NAT rule, and the tunnel came up. A successful ping to the firewall address was misleading, because the reply came from the DMZ server.
 - Syslog and the management interface. By default the firewall sends syslog from the management interface, so a service route was needed for a server in the DMZ.
 - A typo in the rsyslog configuration (the module line and the input line ran together) left rsyslog running without a listener. Rewriting the file fixed it.
-- [Add any other problem you fixed.]
 
 ## Limitations
 - The "remote site" is a Linux VM on the same host with a dummy interface as its LAN, not a separate network.
